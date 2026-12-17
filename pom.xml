@@ -11,7 +11,7 @@
     <groupId>com.ozonehis</groupId>
     <artifactId>ozone-c2c</artifactId>
     <name>Ozone C2C Distribution</name>
-    <version>3.0.0</version>
+    <version>3.1.0-SNAPSHOT</version>
 
     <repositories>
         <repository>
@@ -170,10 +170,10 @@
         <uilibraryVersion>2.0.7</uilibraryVersion>
         <webServicesRestVersion>2.44.0</webServicesRestVersion>
 
-        <eipOdooOpenMRSVersion>2.3.1</eipOdooOpenMRSVersion>
+        <eipOdooOpenMRSVersion>2.4.0-SNAPSHOT</eipOdooOpenMRSVersion>
         <eipOdooOpenMRSArtifactId>eip-odoo-openmrs</eipOdooOpenMRSArtifactId>
 
-        <eipOpenMRSSenaiteVersion>2.3.4</eipOpenMRSSenaiteVersion>
+        <eipOpenMRSSenaiteVersion>2.4.0-SNAPSHOT</eipOpenMRSSenaiteVersion>
         <eipOpenMRSSenaiteArtifactId>eip-openmrs-senaite</eipOpenMRSSenaiteArtifactId>
     </properties>
 
